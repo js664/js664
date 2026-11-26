@@ -17,6 +17,9 @@ my e-mail regarding issues and whatnot: jsvdb.dev@gmail.com
 <img src="assets/cijfer.png" width="22" alt="" /> &nbsp; **[cijferreveal](https://github.com/js664/CijferReveal)** · reveal your somtoday or magister grades like its a Counter-Strike case opening
 &nbsp; &nbsp; &nbsp; [website ↗](https://js664.github.io/CijferReveal/)
 
+<img src="https://raw.githubusercontent.com/js664/SimplySound/5095b3e390e12920564a10976ba90fd8f55ac262/assets/logo.png" width="22" alt="" /> &nbsp; **[simplysound](https://github.com/js664/SimplySound)** · an open-source Windows soundboard you can control from your phone  
+&nbsp; &nbsp; &nbsp; [download ↗](https://github.com/js664/SimplySound/releases/latest)
+
 ### things i’m learning ✦
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,python,lua,cs&theme=dark" height="36" alt="typescript, python, lua and c sharp" /></a>
