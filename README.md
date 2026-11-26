@@ -6,6 +6,7 @@
 ### about me ✦
 
 hey, i’m js ✦ a student making apps, tools and experiments for fun.<br />i build with ai and love turning ideas into things people can try.
+my e-mail regarding issues and whatnot: jsvdb.dev@gmail.com
 
 ### things i’ve made ✦
 
